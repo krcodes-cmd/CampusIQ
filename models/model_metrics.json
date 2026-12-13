@@ -1,0 +1,262 @@
+{
+  "trained_at": "2026-12-13T19:12:41.160025+00:00",
+  "models": [
+    {
+      "model_key": "higher_ed_outcome_rf",
+      "model_name": "Higher-Ed Academic Outcome & Backlog Risk Classifier (Random Forest)",
+      "algorithm": "Scikit-learn RandomForestClassifier (250 trees, balanced_subsample)",
+      "dataset_name": "UCI Predict Students' Dropout and Academic Success (ID 697)",
+      "dataset_source_url": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+      "dataset_license": "CC BY 4.0",
+      "features_used": [
+        "prev_qual_grade",
+        "admission_grade",
+        "age_at_enrollment",
+        "sem1_enrolled",
+        "sem1_evaluations",
+        "sem1_approved",
+        "sem1_grade",
+        "sem1_without_eval",
+        "sem2_enrolled",
+        "sem2_evaluations",
+        "sem2_approved",
+        "sem2_grade",
+        "sem2_without_eval",
+        "scholarship_holder",
+        "debtor",
+        "tuition_up_to_date",
+        "sem1_backlogs",
+        "sem2_backlogs",
+        "sem1_pass_ratio",
+        "sem2_pass_ratio"
+      ],
+      "train_samples": 3539,
+      "test_samples": 885,
+      "metrics": {
+        "accuracy": 0.7537,
+        "precision_weighted": 0.7611,
+        "recall_weighted": 0.7537,
+        "f1_weighted": 0.7564,
+        "precision_macro": 0.7036,
+        "recall_macro": 0.7008,
+        "f1_macro": 0.7009,
+        "top_feature_importances": [
+          {
+            "feature": "sem2_pass_ratio",
+            "importance": 0.1304
+          },
+          {
+            "feature": "sem2_backlogs",
+            "importance": 0.1077
+          },
+          {
+            "feature": "sem2_grade",
+            "importance": 0.0917
+          },
+          {
+            "feature": "sem2_approved",
+            "importance": 0.086
+          },
+          {
+            "feature": "sem1_pass_ratio",
+            "importance": 0.0649
+          },
+          {
+            "feature": "sem1_grade",
+            "importance": 0.0625
+          },
+          {
+            "feature": "admission_grade",
+            "importance": 0.0605
+          },
+          {
+            "feature": "age_at_enrollment",
+            "importance": 0.058
+          },
+          {
+            "feature": "prev_qual_grade",
+            "importance": 0.053
+          },
+          {
+            "feature": "sem1_backlogs",
+            "importance": 0.0493
+          }
+        ]
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Dropout",
+          "Enrolled",
+          "Graduate"
+        ],
+        "matrix": [
+          [
+            209,
+            42,
+            33
+          ],
+          [
+            35,
+            82,
+            42
+          ],
+          [
+            12,
+            54,
+            376
+          ]
+        ]
+      },
+      "limitations": "Trained on 4,424 European higher-education records (0-20 grade scale). Does not contain daily attendance percentages; attendance impact is modeled separately via UCI ID 320.",
+      "artifact_path": "models/higher_ed_outcome_rf.joblib"
+    },
+    {
+      "model_key": "higher_ed_outcome_mlp",
+      "model_name": "Higher-Ed Academic Outcome Neural Network (PyTorch MLP)",
+      "algorithm": "PyTorch Multi-Layer Perceptron (64->32->3, BatchNorm, Dropout, Adam, 60 epochs)",
+      "dataset_name": "UCI Predict Students' Dropout and Academic Success (ID 697)",
+      "dataset_source_url": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+      "dataset_license": "CC BY 4.0",
+      "features_used": [
+        "prev_qual_grade",
+        "admission_grade",
+        "age_at_enrollment",
+        "sem1_enrolled",
+        "sem1_evaluations",
+        "sem1_approved",
+        "sem1_grade",
+        "sem1_without_eval",
+        "sem2_enrolled",
+        "sem2_evaluations",
+        "sem2_approved",
+        "sem2_grade",
+        "sem2_without_eval",
+        "scholarship_holder",
+        "debtor",
+        "tuition_up_to_date",
+        "sem1_backlogs",
+        "sem2_backlogs",
+        "sem1_pass_ratio",
+        "sem2_pass_ratio"
+      ],
+      "train_samples": 3539,
+      "test_samples": 885,
+      "metrics": {
+        "accuracy": 0.722,
+        "precision_weighted": 0.766,
+        "recall_weighted": 0.722,
+        "f1_weighted": 0.7361
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Dropout",
+          "Enrolled",
+          "Graduate"
+        ],
+        "matrix": [
+          [
+            194,
+            62,
+            28
+          ],
+          [
+            23,
+            101,
+            35
+          ],
+          [
+            13,
+            85,
+            344
+          ]
+        ]
+      },
+      "limitations": "Evaluated on the same held-out 20% test split of UCI ID 697 as the Random Forest model. Requires numerical imputation and StandardScaler preprocessing before inference.",
+      "artifact_path": "models/higher_ed_outcome_mlp.pt"
+    },
+    {
+      "model_key": "higher_ed_next_sem_reg",
+      "model_name": "Next-Semester Academic Score Regressor (Gradient Boosting)",
+      "algorithm": "Scikit-learn GradientBoostingRegressor",
+      "dataset_name": "UCI Predict Students' Dropout and Academic Success (ID 697)",
+      "dataset_source_url": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+      "dataset_license": "CC BY 4.0",
+      "features_used": [
+        "prev_qual_grade",
+        "admission_grade",
+        "age_at_enrollment",
+        "sem1_enrolled",
+        "sem1_evaluations",
+        "sem1_approved",
+        "sem1_grade",
+        "sem1_without_eval",
+        "sem1_backlogs",
+        "sem1_pass_ratio",
+        "scholarship_holder",
+        "debtor",
+        "tuition_up_to_date"
+      ],
+      "train_samples": 3395,
+      "test_samples": 849,
+      "metrics": {
+        "mae_scale_0_20": 1.4225,
+        "rmse_scale_0_20": 2.6042,
+        "mae_scale_0_10_sgpa": 0.7113,
+        "r2": 0.7452
+      },
+      "confusion_matrix": null,
+      "limitations": "Predicts 2nd-semester average grade (0-20 scale, mapped to 0-10 SGPA) from 1st-semester indicators. Sudden non-academic disruptions or zero-grade dropouts create variance.",
+      "artifact_path": "models/higher_ed_next_sem_reg.joblib"
+    },
+    {
+      "model_key": "attendance_performance_models",
+      "model_name": "Attendance, Study Hours & Failure Risk Model (UCI Student Performance)",
+      "algorithm": "GradientBoostingRegressor (score) + RandomForestClassifier (failure risk)",
+      "dataset_name": "UCI Student Performance Dataset (ID 320 \u2014 Math + Portuguese)",
+      "dataset_source_url": "https://archive.ics.uci.edu/dataset/320/student+performance",
+      "dataset_license": "CC BY 4.0",
+      "features_used": [
+        "G1",
+        "G2",
+        "absences",
+        "failures",
+        "studytime",
+        "age",
+        "goout",
+        "Walc",
+        "Dalc",
+        "health",
+        "subject_group"
+      ],
+      "train_samples": 835,
+      "test_samples": 209,
+      "metrics": {
+        "failure_accuracy": 0.9234,
+        "failure_precision": 0.8,
+        "failure_recall": 0.8696,
+        "failure_f1": 0.8333,
+        "score_mae_0_20": 0.7378,
+        "score_rmse_0_20": 1.1018,
+        "score_r2": 0.9211
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Pass (>=10/20)",
+          "Fail (<10/20)"
+        ],
+        "matrix": [
+          [
+            153,
+            10
+          ],
+          [
+            6,
+            40
+          ]
+        ]
+      },
+      "limitations": "Trained on 1,044 secondary-education records (Math + Portuguese). Used in CampusIQ specifically to quantify the empirical effect of attendance absences, prior failures, and weekly study hours alongside university features.",
+      "artifact_path": "models/attendance_performance_models.joblib"
+    }
+  ]
+}

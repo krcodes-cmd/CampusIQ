@@ -1,0 +1,48 @@
+{
+  "downloaded_at": "2026-12-13T19:12:25.039335+00:00",
+  "datasets": [
+    {
+      "key": "uci_student_performance",
+      "dataset_id": 320,
+      "name": "UCI Student Performance Dataset",
+      "source_url": "https://archive.ics.uci.edu/dataset/320/student+performance",
+      "download_url": "https://archive.ics.uci.edu/static/public/320/student+performance.zip",
+      "license": "CC BY 4.0",
+      "citation": "Cortez, P. (2008). Student Performance [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5TG7T",
+      "files": [
+        {
+          "filename": "student-mat.csv",
+          "relative_path": "datasets/uci_student_performance/student-mat.csv",
+          "rows": 395,
+          "size_bytes": 56993,
+          "sha256": "e47f9ee225e1ee6e69b7564e6dac7123e80b8486677fe111f351964cef5dec80"
+        },
+        {
+          "filename": "student-por.csv",
+          "relative_path": "datasets/uci_student_performance/student-por.csv",
+          "rows": 649,
+          "size_bytes": 93220,
+          "sha256": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f"
+        }
+      ]
+    },
+    {
+      "key": "uci_dropout_success",
+      "dataset_id": 697,
+      "name": "UCI Predict Students' Dropout and Academic Success",
+      "source_url": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+      "download_url": "https://archive.ics.uci.edu/static/public/697/predict+students+dropout+and+academic+success.zip",
+      "license": "CC BY 4.0",
+      "citation": "Realinho, V., Vieira Martins, M., Machado, J., & Baptista, L. (2021). Predict Students' Dropout and Academic Success [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5MC89",
+      "files": [
+        {
+          "filename": "data.csv",
+          "relative_path": "datasets/uci_dropout_success/data.csv",
+          "rows": 4424,
+          "size_bytes": 533230,
+          "sha256": "3ef126de5cefff26eb11fbb4237f1a1401cb64b488e2f1d598c23cedeb4c45ae"
+        }
+      ]
+    }
+  ]
+}

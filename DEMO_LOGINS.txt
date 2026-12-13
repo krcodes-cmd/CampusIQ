@@ -1,0 +1,44 @@
+================================================================================
+CampusIQ — Accessible Login Credentials & Database Quick Reference
+================================================================================
+Website UI      : http://localhost:5173
+Backend API     : http://localhost:8000
+Swagger Docs    : http://localhost:8000/docs
+
+PostgreSQL Database (Local / Portable PostgreSQL 16.6)
+  Host          : localhost
+  Port          : 5432 (or auto-synced alternate port in .env if 5432 is busy)
+  Database      : campusiq
+  Username      : postgres
+  Password      : postgres
+
+Machine-Readable Login Dataset Files:
+  JSON          : datasets\demo_credentials.json
+  CSV           : datasets\demo_credentials.csv
+
+--------------------------------------------------------------------------------
+DEMO LOGIN ACCOUNTS (FICTIONAL DEMO DATA)
+--------------------------------------------------------------------------------
+1. Super Admin (Platform-Wide)
+   Email        : superadmin@campusiq.edu
+   Password     : SuperAdmin@123
+
+2. Apex Institute of Technology (AIT — Private)
+   College Admin: admin@apex.edu          / Admin@123
+   Faculty (CSE): faculty@apex.edu        / Faculty@123
+   Faculty (ECE): faculty2@apex.edu       / Faculty@123
+   Placement Off: placement@apex.edu      / Placement@123
+   Student (CSE): student@apex.edu        / Student@123
+   At-Risk Demo : student3@apex.edu       / Student@123
+   (Additional AIT students: student2@apex.edu .. student7@apex.edu / Student@123)
+
+3. National Engineering College (NEC — Government, Tenant Isolation Demo)
+   College Admin: admin@nec.edu           / Admin@123
+   Faculty      : faculty@nec.edu         / Faculty@123
+   Placement Off: placement@nec.edu       / Placement@123
+   Student      : student@nec.edu         / Student@123
+
+4. Horizon College of Engineering (HCE — Private, Tenant Isolation Demo)
+   College Admin: admin@horizon.edu       / Admin@123
+   Student      : student@horizon.edu     / Student@123
+================================================================================

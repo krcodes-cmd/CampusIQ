@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="780" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Top Title Banner -->
+  <rect x="24" y="20" width="1152" height="68" rx="12" fill="url(#headerGrad)" filter="shadow"/>
+  <text x="48" y="51" font-size="22" font-weight="800" fill="#FFFFFF">CampusIQ — Multi-Tenant System Architecture</text>
+  <text x="48" y="73" font-size="12.5" fill="#E0E7FF">Four-Tier SaaS Architecture • Strict Tenant Isolation (college_id) • Open-Source AI/ML &amp; PostgreSQL Persistence</text>
+  <rect x="970" y="34" width="186" height="38" rx="8" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.3"/>
+  <text x="1063" y="57" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Local Windows 11 Stack</text>
+
+  <!-- TIER 1: PRESENTATION LAYER -->
+  <rect x="24" y="106" width="1152" height="126" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="shadow"/>
+  <rect x="24" y="106" width="184" height="126" rx="12" fill="#EEF2FF"/>
+  <rect x="192" y="106" width="16" height="126" fill="#EEF2FF"/>
+  <text x="40" y="138" font-size="11" font-weight="700" fill="#4338CA">LAYER 1</text>
+  <text x="40" y="158" font-size="15" font-weight="800" fill="#1E1B4B">Presentation</text>
+  <text x="40" y="176" font-size="15" font-weight="800" fill="#1E1B4B">&amp; Client Tier</text>
+  <text x="40" y="198" font-size="11" fill="#475569">React 18 • Vite 5</text>
+  <text x="40" y="213" font-size="11" fill="#475569">Tailwind • Recharts</text>
+
+  <!-- 5 Role Cards -->
+  <g font-size="11.5">
+    <rect x="224" y="122" width="174" height="92" rx="8" fill="#F8FAFC" stroke="#C7D2FE"/>
+    <text x="236" y="143" font-weight="700" fill="#312E81">Super Admin Portal</text>
+    <text x="236" y="161" fill="#475569">College Approvals</text>
+    <text x="236" y="177" fill="#475569">User Provisioning</text>
+    <text x="236" y="193" fill="#475569">Platform Audit &amp; Config</text>
+
+    <rect x="410" y="122" width="174" height="92" rx="8" fill="#F8FAFC" stroke="#C7D2FE"/>
+    <text x="422" y="143" font-weight="700" fill="#312E81">College Admin Portal</text>
+    <text x="422" y="161" fill="#475569">Admission Assignment</text>
+    <text x="422" y="177" fill="#475569">Final Approve / Reject</text>
+    <text x="422" y="193" fill="#475569">College KB &amp; Reports</text>
+
+    <rect x="596" y="122" width="174" height="92" rx="8" fill="#F8FAFC" stroke="#C7D2FE"/>
+    <text x="608" y="143" font-weight="700" fill="#312E81">Faculty Workspace</text>
+    <text x="608" y="161" fill="#475569">Assigned Students</text>
+    <text x="608" y="177" fill="#475569">Attendance &amp; Marks</text>
+    <text x="608" y="193" fill="#475569">Doc Verification Only</text>
+
+    <rect x="782" y="122" width="174" height="92" rx="8" fill="#F8FAFC" stroke="#C7D2FE"/>
+    <text x="794" y="143" font-weight="700" fill="#312E81">Placement Officer</text>
+    <text x="794" y="161" fill="#475569">Student ATS Profiles</text>
+    <text x="794" y="177" fill="#475569">Career Readiness</text>
+    <text x="794" y="193" fill="#475569">Campus Hiring Drives</text>
+
+    <rect x="968" y="122" width="192" height="92" rx="8" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.3"/>
+    <text x="980" y="143" font-weight="700" fill="#312E81">Student Intelligence</text>
+    <text x="980" y="161" fill="#475569">Admission Chat &amp; Apply</text>
+    <text x="980" y="177" fill="#475569">ML Risk &amp; Resume ATS</text>
+    <text x="980" y="193" fill="#475569">Career &amp; Interview Prep</text>
+  </g>
+
+  <!-- Arrow Layer 1 -> Layer 2 -->
+  <line x1="600" y1="232" x2="600" y2="262" stroke="#4F46E5" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <rect x="462" y="236" width="276" height="20" rx="10" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <text x="600" y="250" font-size="10.5" font-weight="700" fill="#3730A3" text-anchor="middle">HTTPS / REST JSON + Bearer JWT (Axios Proxy :5173 → :8000)</text>
+
+  <!-- TIER 2: API & SECURITY LAYER -->
+  <rect x="24" y="266" width="1152" height="122" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="shadow"/>
+  <rect x="24" y="266" width="184" height="122" rx="12" fill="#ECFEFF"/>
+  <rect x="192" y="266" width="16" height="122" fill="#ECFEFF"/>
+  <text x="40" y="298" font-size="11" font-weight="700" fill="#0E7490">LAYER 2</text>
+  <text x="40" y="318" font-size="15" font-weight="800" fill="#164E63">API Gateway &amp;</text>
+  <text x="40" y="336" font-size="15" font-weight="800" fill="#164E63">Tenant Security</text>
+  <text x="40" y="358" font-size="11" fill="#475569">FastAPI • Pydantic v2</text>
+  <text x="40" y="373" font-size="11" fill="#475569">86 REST Endpoints</text>
+
+  <g font-size="11.5">
+    <rect x="224" y="282" width="224" height="90" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+    <text x="236" y="303" font-weight="700" fill="#115E59">Authentication &amp; Sessions</text>
+    <text x="236" y="321" fill="#334155">• Bcrypt Password Hashing (12 rounds)</text>
+    <text x="236" y="337" fill="#334155">• HS256 JWT + Refresh Token Flow</text>
+    <text x="236" y="353" fill="#334155">• Server-Side JTI Session Revocation</text>
+
+    <rect x="462" y="282" width="224" height="90" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+    <text x="474" y="303" font-weight="700" fill="#115E59">RBAC &amp; Tenant Isolation</text>
+    <text x="474" y="321" fill="#334155">• require_roles() Endpoint Guards</text>
+    <text x="474" y="337" fill="#334155">• assert_college_access() → HTTP 403</text>
+    <text x="474" y="353" fill="#334155">• Faculty Assigned-Student Scoping</text>
+
+    <rect x="700" y="282" width="224" height="90" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+    <text x="712" y="303" font-weight="700" fill="#115E59">12 Modular FastAPI Routers</text>
+    <text x="712" y="321" fill="#334155">• Public / Auth / Super &amp; College Admin</text>
+    <text x="712" y="337" fill="#334155">• Admissions / Academics / Predictions</text>
+    <text x="712" y="353" fill="#334155">• Resumes / Career / Interview / Notify</text>
+
+    <rect x="938" y="282" width="222" height="90" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+    <text x="950" y="303" font-weight="700" fill="#115E59">Upload &amp; Audit Guardrails</text>
+    <text x="950" y="321" fill="#334155">• Whitelist + 5 MB Size Limit</text>
+    <text x="950" y="337" fill="#334155">• Path Traversal Prevention</text>
+    <text x="950" y="353" fill="#334155">• Immutable Audit &amp; Activity Logs</text>
+  </g>
+
+  <!-- Arrow Layer 2 -> Layer 3 -->
+  <line x1="600" y1="388" x2="600" y2="418" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+  <rect x="480" y="392" width="240" height="20" rx="10" fill="#CCFBF1" stroke="#5EEAD4"/>
+  <text x="600" y="406" font-size="10.5" font-weight="700" fill="#115E59" text-anchor="middle">Local Python Service Invocation (Zero Paid APIs)</text>
+
+  <!-- TIER 3: AI / ML / NLP LAYER -->
+  <rect x="24" y="422" width="1152" height="142" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="shadow"/>
+  <rect x="24" y="422" width="184" height="142" rx="12" fill="#FEF3C7"/>
+  <rect x="192" y="422" width="16" height="142" fill="#FEF3C7"/>
+  <text x="40" y="454" font-size="11" font-weight="700" fill="#B45309">LAYER 3</text>
+  <text x="40" y="474" font-size="15" font-weight="800" fill="#78350F">Open-Source</text>
+  <text x="40" y="492" font-size="15" font-weight="800" fill="#78350F">AI / ML &amp; NLP</text>
+  <text x="40" y="514" font-size="11" fill="#475569">Scikit-learn • PyTorch</text>
+  <text x="40" y="529" font-size="11" fill="#475569">Hugging Face • TF-IDF</text>
+  <text x="40" y="544" font-size="11" fill="#475569">pypdf • python-docx</text>
+
+  <g font-size="11">
+    <rect x="224" y="438" width="224" height="110" rx="8" fill="#FFFBEB" stroke="#FCD34D"/>
+    <text x="236" y="459" font-size="12" font-weight="700" fill="#92400E">1. Admission AI Assistant</text>
+    <text x="236" y="477" fill="#334155">• all-MiniLM-L6-v2 (65% weight)</text>
+    <text x="236" y="493" fill="#334155">• TF-IDF Bigram Similarity (35%)</text>
+    <text x="236" y="509" fill="#334155">• Strictly Filtered by college_id</text>
+    <text x="236" y="525" fill="#334155">• Threshold ≥0.30 Anti-Hallucination</text>
+
+    <rect x="462" y="438" width="224" height="110" rx="8" fill="#FFFBEB" stroke="#FCD34D"/>
+    <text x="474" y="459" font-size="12" font-weight="700" fill="#92400E">2. Performance ML Predictor</text>
+    <text x="474" y="477" fill="#334155">• UCI 697 RandomForest + PyTorch MLP</text>
+    <text x="474" y="493" fill="#334155">• UCI 697 GradBoost Next-Sem Reg</text>
+    <text x="474" y="509" fill="#334155">• UCI 320 Attendance/Study Risk</text>
+    <text x="474" y="525" fill="#334155">• Auto High-Risk Alert Triggers</text>
+
+    <rect x="700" y="438" width="224" height="110" rx="8" fill="#FFFBEB" stroke="#FCD34D"/>
+    <text x="712" y="459" font-size="12" font-weight="700" fill="#92400E">3. Resume ATS Analyzer</text>
+    <text x="712" y="477" fill="#334155">• PDF / DOCX / TXT Text Extraction</text>
+    <text x="712" y="493" fill="#334155">• Scanned PDF Detection Guard</text>
+    <text x="712" y="509" fill="#334155">• Transparent 100-pt ATS Formula</text>
+    <text x="712" y="525" fill="#334155">• 20 Predefined Role TF-IDF Match</text>
+
+    <rect x="938" y="438" width="222" height="110" rx="8" fill="#FFFBEB" stroke="#FCD34D"/>
+    <text x="950" y="459" font-size="12" font-weight="700" fill="#92400E">4. Career &amp; Interview Engine</text>
+    <text x="950" y="477" fill="#334155">• 50% Skill Level + 25% Interest</text>
+    <text x="950" y="493" fill="#334155">  + 25% Academic Stream Affinity</text>
+    <text x="950" y="509" fill="#334155">• Explainable Gap &amp; Course Map</text>
+    <text x="950" y="525" fill="#334155">• 6-Branch Structured Q&amp;A Bank</text>
+  </g>
+
+  <!-- Arrow Layer 3 -> Layer 4 -->
+  <line x1="600" y1="564" x2="600" y2="594" stroke="#475569" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+  <rect x="478" y="568" width="244" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="600" y="582" font-size="10.5" font-weight="700" fill="#334155" text-anchor="middle">SQLAlchemy 2.0 ORM • Joblib / PyTorch Artifacts</text>
+
+  <!-- TIER 4: DATA & STORAGE LAYER -->
+  <rect x="24" y="598" width="1152" height="156" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="shadow"/>
+  <rect x="24" y="598" width="184" height="156" rx="12" fill="#ECFDF5"/>
+  <rect x="192" y="598" width="16" height="156" fill="#ECFDF5"/>
+  <text x="40" y="632" font-size="11" font-weight="700" fill="#047857">LAYER 4</text>
+  <text x="40" y="652" font-size="15" font-weight="800" fill="#064E3B">Persistence &amp;</text>
+  <text x="40" y="670" font-size="15" font-weight="800" fill="#064E3B">Model Store</text>
+  <text x="40" y="692" font-size="11" fill="#475569">PostgreSQL 16.6</text>
+  <text x="40" y="707" font-size="11" fill="#475569">Alembic Migrations</text>
+  <text x="40" y="722" font-size="11" fill="#475569">Local Artifact Store</text>
+
+  <g font-size="11">
+    <rect x="224" y="614" width="380" height="124" rx="8" fill="#F0FDF4" stroke="#86EFAC"/>
+    <text x="238" y="635" font-size="12" font-weight="700" fill="#065F46">PostgreSQL 16.6 Normalized Database (32 Tables)</text>
+    <text x="238" y="655" fill="#334155">• Tenancy: colleges, college_registration_requests, departments, courses</text>
+    <text x="238" y="672" fill="#334155">• Identity: roles, users, user_sessions, students, faculty, placement_officers</text>
+    <text x="238" y="689" fill="#334155">• Academics &amp; Admissions: attendance, academic_records, admission_*</text>
+    <text x="238" y="706" fill="#334155">• Career &amp; Governance: resumes, resume_analysis, notifications, audit_logs</text>
+    <text x="238" y="723" fill="#047857" font-weight="600">✓ Strictly separated from UCI ML training CSVs</text>
+
+    <rect x="618" y="614" width="272" height="124" rx="8" fill="#F0FDF4" stroke="#86EFAC"/>
+    <text x="632" y="635" font-size="12" font-weight="700" fill="#065F46">ML Model &amp; Dataset Repository</text>
+    <text x="632" y="655" fill="#334155">• datasets/uci_dropout_success/ (4,424)</text>
+    <text x="632" y="672" fill="#334155">• datasets/uci_student_performance/ (1,044)</text>
+    <text x="632" y="689" fill="#334155">• models/*.joblib (Scikit-learn Pipelines)</text>
+    <text x="632" y="706" fill="#334155">• models/higher_ed_outcome_mlp.pt</text>
+    <text x="632" y="723" fill="#334155">• models/model_metrics.json (Evaluated)</text>
+
+    <rect x="904" y="614" width="256" height="124" rx="8" fill="#F0FDF4" stroke="#86EFAC"/>
+    <text x="918" y="635" font-size="12" font-weight="700" fill="#065F46">Tenant Document Storage</text>
+    <text x="918" y="655" fill="#334155">• backend/storage/uploads/</text>
+    <text x="918" y="672" fill="#334155">  ├─ college_registrations/</text>
+    <text x="918" y="689" fill="#334155">  ├─ admissions/college_{id}/</text>
+    <text x="918" y="706" fill="#334155">  └─ resumes/college_{id}/</text>
+    <text x="918" y="723" fill="#047857" font-weight="600">✓ Auth-gated download endpoints</text>
+  </g>
+</svg>

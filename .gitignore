@@ -1,0 +1,32 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+env/
+
+# Portable local PostgreSQL & tools & portable distribution
+.pg_local/
+.tools/
+CampusIQ_Portable/
+CampusIQ_Portable.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Runtime storage & logs
+backend/storage/uploads/
+*.log
+*.tmp
+
+# Dataset archives (raw CSVs / manifests may remain or be re-downloaded)
+datasets/*.zip
+datasets/*.tar.gz
